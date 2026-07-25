@@ -15,7 +15,7 @@ and MAC/vendor lookups.
 
 | File | Description |
 |------|-------------|
-| [`Network-Traffic-Report.md`](Network-Traffic-Report.md) | Full report with every answer + the Wireshark display filter used |
+| [`Network-Traffic-Report.pdf`](Network-Traffic-Report.pdf) | Full report (PDF) with every answer + the Wireshark display filter used |
 
 ## Quick Answer Summary
 
